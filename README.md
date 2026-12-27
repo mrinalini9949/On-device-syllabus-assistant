@@ -1,7 +1,6 @@
 On Device Syllabus Assistant
 
 
-
 Candidate: Mrinalini Mansabdar, Hyderabad  
 
 Assignment: Reducate.ai AI and Data Science Intern
@@ -26,11 +25,11 @@ Document:
 
 \- Bannari Amman Institute of Technology, B.Tech. Artificial Intelligence
 
-&#x20; and Data Science, 2026 Regulations, Curriculum \& Syllabi
+ and Data Science, 2026 Regulations, Curriculum \& Syllabi
 
 \- Public source:
 
-&#x20; https://www.bitsathy.ac.in/wp-content/uploads/AIDS-R2026-Syllbus-Book-1.pdf
+ https://www.bitsathy.ac.in/wp-content/uploads/AIDS-R2026-Syllbus-Book-1.pdf
 
 \- Length: 53 PDF pages
 
@@ -38,7 +37,7 @@ Document:
 
 \- Citations use PDF-file page numbers. Printed page number = PDF page - 2.
 
-&#x20; Example: Generative AI is on PDF p.12, printed p.10.
+ Example: Generative AI is on PDF p.12, printed p.10.
 
 
 
@@ -68,7 +67,7 @@ ollama pull qwen2.5:3b
 
 python app.py
 
-```
+
 
 
 
@@ -104,23 +103,23 @@ How it works:
 
 2\. Each page is split into overlapping word chunks. Final chunk size is
 
-&#x20;  120 words with 50 words of overlap.
+  120 words with 50 words of overlap.
 
 3\. A TF-IDF style search ranks chunks. Rare question words count more than
 
-&#x20;  common words.
+  common words.
 
 4\. The top 4 chunks are sent to the local Qwen model with strict rules:
 
-&#x20;  answer only from the passages, cite PDF pages, or refuse exactly with
+  answer only from the passages, cite PDF pages, or refuse exactly with
 
-&#x20;  "I could not find this in the document."
+ "I could not find this in the document."
 
 5\. A coverage gate refuses before calling the model if too few meaningful
 
-&#x20;  question terms appear in the retrieved chunks. This reduces fabrication
+  question terms appear in the retrieved chunks. This reduces fabrication
 
-&#x20;  but can over-refuse some answerable questions.
+  but can over-refuse some answerable questions.
 
 
 
@@ -204,31 +203,31 @@ Three worst failures:
 
 1\. Over refusal: Several answerable hard questions were refused instantly
 
-&#x20;  because the coverage gate found too few exact question terms in retrieved
+  because the coverage gate found too few exact question terms in retrieved
 
-&#x20;  chunks. Fix next: soften the gate, add synonyms, or use a small local
+  chunks. Fix next: soften the gate, add synonyms, or use a small local
 
-&#x20;  embedding model for semantic search.
+  embedding model for semantic search.
 
 
 
 2\. Table confusion: The model confused credits with hours and added
 
-&#x20;  unrelated table numbers, for example claiming 86 total credits in one
+  unrelated table numbers, for example claiming 86 total credits in one
 
-&#x20;  answer. Fix next: parse curriculum tables into structured rows with
+  answer. Fix next: parse curriculum tables into structured rows with
 
-&#x20;  semester, course code, course name, L-T-P-C and marks.
+  semester, course code, course name, L-T-P-C and marks.
 
 
 
 3\. Retrieval and citation errors: Search sometimes returned irrelevant
 
-&#x20;  semester pages, and the model sometimes omitted or misstated citations.
+  semester pages, and the model sometimes omitted or misstated citations.
 
-&#x20;  Fix next: rerank retrieved chunks, require citation checking against the
+  Fix next: rerank retrieved chunks, require citation checking against the
 
-&#x20;  retrieved passages, and reject answers whose cited page was not retrieved.
+  retrieved passages, and reject answers whose cited page was not retrieved.
 
 
 
