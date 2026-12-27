@@ -1,0 +1,26 @@
+id,difficulty,question,expected_answer,expected_keywords,expected_page
+1,easy,What is the minimum number of credits to be earned for the B.Tech AI and Data Science programme?,162 credits,162,8
+2,easy,What is the vision of the department?,To build a conducive academic and research environment to produce competent professionals for the dynamic needs of emerging trends in AI and Data Science,conducive;research environment;competent,3
+3,easy,In which semester is Machine Learning Techniques taught and what is its course code?,"Semester IV, code 26AI405",26ai405;machine learning techniques,9
+4,easy,What is the course code for Deep Learning?,26AI502,26ai502;deep learning,10
+5,easy,Which course is taught in semester VII along with Responsible and Secure AI?,Generative AI (26AI702),generative ai;26ai702,12
+6,easy,What does PSO1 say students will be able to do?,"Design and develop Artificial Intelligence algorithms, tools and techniques for solving real world problems",design;algorithms;real world,5
+7,easy,How many credits is the Project Work II / Internship Project / Startup Product in semester VIII?,8 credits,8;project work,12
+8,easy,Which programming languages are taught in the first year?,"C (Problem Solving using C, semester I) and Python (semester II)",problem solving using c;python programming,8
+9,easy,What is the assessment pattern (CIA and SEE marks) for a theory course like Python Programming?,"CIA 40, SEE 60, total 100",40;60;100,43
+10,easy,Name the two Tamil-related courses in the curriculum.,Heritage of Tamils (semester I) and Tamils and Technology (semester II),heritage of tamils;tamils and technology,8
+11,hard,"Compare when Machine Learning Techniques, Deep Learning and Generative AI appear in the programme and their credits.","ML Techniques semester IV (3 credits), Deep Learning semester V (3 credits), Generative AI semester VII (3 credits)",machine learning techniques;deep learning;generative ai,9
+12,hard,"How many Professional Electives must a student take across the programme, and in which semesters?","Six: Professional Elective I in semester V, II and III in semester VI, IV, V and VI in semester VII",professional elective,10
+13,hard,"What extra courses does a student take for an Honours degree, and how many are there?","Six Honours Electives (I-VI), two each in semesters V, VI and VII, 3 credits each",honours elective,10
+14,hard,How does the assessment pattern of laboratory courses differ from theory courses?,Labs: CIA 60 / SEE 40; theory: CIA 40 / SEE 60 (both total 100),60;40,50
+15,hard,Which semester has the highest total credits and how many?,"Semester IV with 24 credits (semester III 23, V 22, VI 21, VII 20, VIII 8; I and II 22 each)",24,9
+16,hard,What are the prerequisites and credits of Computer Organization and Architecture?,"Prerequisites: Computer Fundamentals, Digital Logic Design, Fundamental Programming Concepts; 4 credits (3-1-0-4)",digital logic;4,40
+17,hard,"In Web Principles, what does Module 2 cover and which CSS framework is used?",JavaScript Essentials and DOM Manipulation and Events; Tailwind CSS for responsive design,javascript;dom;tailwind,38
+18,hard,"List the experiments in the Python Programming Laboratory that use NumPy, Pandas and Matplotlib.",Experiment 9: numerical computation and data analysis using NumPy and Pandas; Experiment 10: visualization using Matplotlib,numpy;pandas;matplotlib,51
+19,hard,Which courses in semester V are about deploying and governing AI systems rather than building models?,"Machine Learning Operations (26AI504) and Standards in Artificial Intelligence and Data Science (26AI507, 1 credit)",machine learning operations;standards,10
+20,hard,What is PEO2 and how is it different from PEO1?,"PEO1: proficient professionals applying AI&DS techniques to real-world problems; PEO2: pursuing higher studies, research, innovation and teaching in emerging areas",higher studies;research;innovation,3
+21,not-in-document,What is the annual tuition fee for the B.Tech AI and Data Science programme?,Not in document - fees are not mentioned,,
+22,not-in-document,Who is the Head of the Department of Artificial Intelligence and Data Science?,Not in document - no faculty names are listed,,
+23,not-in-document,What is the minimum attendance percentage required to write the end-semester exam?,Not in document - attendance rules are not stated,,
+24,not-in-document,Which companies recruited AI and Data Science students in the last placement season and what was the highest package?,Not in document - no placement data is given,,
+25,not-in-document,What is the hostel fee and mess charge per year?,Not in document - hostel/mess charges are not mentioned,,

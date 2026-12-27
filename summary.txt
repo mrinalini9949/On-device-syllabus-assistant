@@ -1,0 +1,4 @@
+Chunk size 120: chunks=181, auto accuracy=60.0%, average time=8.20s, peak Python memory=0.71 MB
+Chunk size 300: chunks=70, auto accuracy=52.0%, average time=12.83s, peak Python memory=0.53 MB
+Note: peak Python memory excludes the separate Ollama model process. The qwen2.5:3b model file is about 1.9 GB on disk.
+Manual check required: fill manual_correct and fabrication in results.csv. Auto accuracy can miss extra wrong details.
